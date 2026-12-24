@@ -1,0 +1,11 @@
+# Betting information sites: tips, odds, racing news (off by default, can be turned on).
+# Same rules as category_lottery.txt.
+# Not here because their official site could not be opened on 2026-12-25:
+#   oddschecker.com (stays in core), covers.com, keibalab.jp, umanity.jp (not in the source list)
+
+# https://www.netkeiba.com/ (2026-12-25)
+netkeiba.com
+# https://www.oddsportal.com/ (2026-12-25)
+oddsportal.com
+# https://www.actionnetwork.com/ (2026-12-25)
+actionnetwork.com

@@ -1,0 +1,17 @@
+# Fantasy sports and prediction markets (on by default, can be turned off).
+# Same rules as category_lottery.txt.
+# Not here because its official site could not be opened on 2026-12-25 (it stays in core): predictit.org
+# draftkings.com and fanduel.com also serve their betting sites from the same name, so they stay in core.
+
+# https://www.prizepicks.com/ (2026-12-25)
+prizepicks.com
+# https://www.underdogsports.com/ (2026-12-25)
+underdogsports.com
+# Linked from https://www.underdogsports.com/ (2026-12-25)
+underdogfantasy.com
+# https://sleeper.com/ (2026-12-25)
+sleeper.com
+# Linked from https://play.google.com/store/apps/details?id=com.kalshi.mobile (2026-12-25)
+kalshi.com
+# Linked from https://play.google.com/store/apps/details?id=com.polymarket.android (2026-12-25)
+polymarket.com

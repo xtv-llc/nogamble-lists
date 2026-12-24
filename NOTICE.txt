@@ -1,0 +1,21 @@
+NoGamble - block list sources and licenses
+
+Sources
+  HaGeZi DNS Blocklists, "Gambling" list (medium), https://github.com/hagezi/dns-blocklists
+        Copyright (c) HaGeZi and contributors (GPL-3.0). The snapshot in use is recorded in manifest.json.
+  Additions by NoGamble: a small number of sites that are not in the list above (jp_supplement.txt and the
+        category files).
+
+License
+  GNU General Public License, version 3 (GPL-3.0). The full text is in LICENSE (in the app:
+  Settings > Block list sources & licenses). No further restrictions are imposed.
+
+Changes made by NoGamble
+  - Sites added by NoGamble are merged into the HaGeZi list.
+  - Domains are lowercased, trailing dots removed, internationalized names converted to Punycode.
+  - Names with fewer than two labels, and IP addresses, are dropped.
+  - Duplicates are removed, and subdomains are dropped when their parent domain is already listed.
+  - The list is split into categories (core, lottery, fantasy, info).
+  - Sites that are not gambling are removed (pass.txt).
+  - Each list is published as plain text (.txt) and as sorted 64-bit FNV-1a hashes (.bin) for matching on the device.
+    The app ships the .bin files; the plain text is produced by the same build.

@@ -1,0 +1,8 @@
+example.com	576846634e2714c6
+doubleclick.net	dc8c04cd127775cd
+ads.doubleclick.net	f077f55d4249d055
+yads.yahoo.co.jp	b0f04ad6c206ea9c
+a.b.c.d.example.org	c733afe71f4febcd
+xn--eckwd4c7c.jp	81fd2d7953ae57d6
+a	af63dc4c8601ec8c
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.com	d5bcaa32b6957fd0

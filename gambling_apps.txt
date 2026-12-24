@@ -1,0 +1,55 @@
+# Gambling apps NoGamble blocks. One package name per line; a trailing * matches by prefix.
+# Source: design doc v1 chapters 10 and 20 (checked on Google Play listings, 2026-12-10).
+# [core] is always blocked. [lottery] and [fantasy] are on by default, [info] is off by default.
+# [excluded] is never blocked: pretend casino games are not handled in this version.
+# <queries> in AndroidManifest.xml must list the exact names of the blocking sections (checked by GamblingAppsTest).
+
+[core]
+# US
+com.draftkings.sportsbook
+com.fanduel.sportsbook
+com.playmgm.nj.sports
+com.williamhill.us.nj.sports
+com.bet365SportsNJ.Bet365_ApplicationNJ
+com.betfanatics.sportsbook.android
+com.hardrockdigital.client
+com.draftkings.casino
+com.fanduel.casino
+com.playmgmcasino.nj
+com.fanduel.racing
+co.vgw.chumbalite
+com.mcluck
+com.pulsz
+com.h5g.high5casino
+# Japan
+jp.go.jra.JRA_officialApp_android
+jp.co.epaddock.spat4
+jp.co.rakuten.keiba
+com.oddspark.sop.android.production
+jp.boatrace.android.boatraceapp
+jp.winticket.app
+jp.kdreams.keirin
+com.chariloto.cla
+com.tipstar
+jp.betimo.betimo
+
+[lottery]
+com.jackpocket
+com.nttdocomo.android.toto
+jp.co.rakuten.toto.okupita
+jp.takarakujiofficial.android
+
+[fantasy]
+com.draftkings.dknativermgGP
+com.fanduel.android.self
+com.myprizepicks.myprizepicks
+com.underdogsports.fantasy
+com.kalshi.mobile
+com.polymarket.android
+com.draftkings.predict
+
+[info]
+jp.co.netdreamers.netkeiba
+
+[excluded]
+net.sp777town.gp.ps*

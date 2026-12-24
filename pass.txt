@@ -1,0 +1,12 @@
+# Sites in the source list that are not gambling. They are removed from every list.
+# Newspaper (found in stage 0, 2026-12-23)
+mundodeportivo.com
+# Live scores (found in stage 0, 2026-12-23)
+365scores.com
+flashscore.fr
+# The same score service as flashscore.fr under another domain (2026-12-25)
+flashscore.com.br
+# Live scores (2026-12-25)
+aiscore.com
+# Crypto token site: stocks and crypto are not handled in this version (2026-12-25)
+pump.fun

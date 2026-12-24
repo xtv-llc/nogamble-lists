@@ -1,0 +1,21 @@
+# Lotteries and sports lotteries (on by default, can be turned off).
+# One name per line; the name and everything under it is taken out of the core list and put here.
+# A name that is not in the source list is added to this category.
+# Each name was confirmed on an official page; the note above it says where and when.
+
+# Official site of the lottery, linked from the lottery association https://jla-takarakuji.or.jp/ (2026-12-25)
+takarakuji-official.jp
+# https://takarakuji.rakuten.co.jp/ (2026-12-25)
+takarakuji.rakuten.co.jp
+# https://toto.rakuten.co.jp/ (2026-12-25)
+toto.rakuten.co.jp
+# Linked from the operator https://www.jpnsport.go.jp/sportspromotion/index.html (2026-12-25)
+toto-dream.com
+# Confirmed on its official page (2026-12-23, same entry as in jp_supplement.txt)
+toto.docomo.ne.jp
+# https://www.powerball.com/ (2026-12-25)
+powerball.com
+# https://www.megamillions.com/ (2026-12-25)
+megamillions.com
+# https://www.lottery.com/ (2026-12-25)
+lottery.com
