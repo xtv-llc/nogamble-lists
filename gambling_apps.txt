@@ -1,5 +1,5 @@
 # Gambling apps NoGamble blocks. One package name per line; a trailing * matches by prefix.
-# Source: design doc v1 chapters 10 and 20 (checked on Google Play listings, 2026-12-10).
+# Every name was checked on its Google Play listing (2026-12-10 and 2026-12-25).
 # [core] is always blocked. [lottery] and [fantasy] are on by default, [info] is off by default.
 # [excluded] is never blocked: pretend casino games are not handled in this version.
 # <queries> in AndroidManifest.xml must list the exact names of the blocking sections (checked by GamblingAppsTest).
@@ -32,12 +32,143 @@ jp.kdreams.keirin
 com.chariloto.cla
 com.tipstar
 jp.betimo.betimo
+# US: rated "Adults only 18+" (real-money) or sweepstakes casinos and social sportsbooks
+com.gamesys.ballycasino
+com.caesarsdigital.igaming.caesarspalaceonline
+com.betfanatics.casino
+com.gan.wynn
+com.fanduel.poker
+com.rush.ri
+com.goldennugget.casino
+com.pennentertainment.hc
+com.bet365.bet365CasinoApp.play.NewJersey
+com.borgatapoker.casino.wrapper
+com.palainteractive.fourwinds.michigan
+com.wsoppa.gp
+com.wsopmi.gp
+com.wsopnv.gp
+com.wsopnj.gp
+com.mvpdrawpoker.app
+pa.mgmpoker.poker
+mi.mgmpoker.poker
+pa.borgata.poker
+com.borgata.poker
+com.parxcasino.pa.app.play.us
+com.parxcasino.nj.app.play.us
+com.playstar.casino.prod
+com.awi.whrp
+com.borgata.nj.sports
+com.desert.diamond
+com.espn.bet
+com.jackentertainment.jack
+com.igt.boyd.nv
+com.igt.boomers.nv
+com.igt.mobil.mioskstw.ri
+com.ballys.monopoly
+com.boydgaming.stardustcasino
+com.boydinteractive.mohegansun
+com.mohegan.casino
+com.mohegansunnj.pro
+com.resortscasino.pro
+com.circalasvegas.sports
+com.coolbet.stations
+com.wynnlasvegas.sports
+com.gamewise.us.miamivalley.oh
+com.primesportsoh.app
+com.hardrockdigital.client.casino
+com.jackpocket.casino
+com.dkhorse.android
+com.drf.bets.app
+com.gbe.android.nyra.googleplay
+com.twinspires.android
+com.dara.casino
+com.hellomillions
+com.sportzino
+com.scpsllc.zula
+com.spinpals.app
+com.sixty6.app
+com.sweepjungle.app
+com.luckystake.app
+com.tyche.luxiprize
+com.fliff.fapp
+com.rebet.android_frontend
+com.snoopdog.app
+cc.ace.app
+com.sgllc.fortunecoins
+com.yaycasino
+com.americanluck
+com.chanced.app
+# UK
+com.betmgm
+com.foxy.casino
+com.mrqapp.android
+com.ladbrokes.android.mcasino
+com.betway.casino
+com.r888.rl
+com.partycasino.casino
+com.gala.android.vegas
+com.gala.android.spins
+com.gamesys.jackpotjoy
+com.bet365.bet365GamesApp.play
+com.gamesys.rainbowrichescasino
+com.bet365Wrapper.Bet365_Application
+com.betfred.mobilecontainer
+com.williamhill.sports.android
+com.paddypower.sportsbook.u.inhouse
+com.betvictor.bettingapp.uk
+com.midnite
+com.skybet.app.skybet
+com.mobenga.ladbrokes
+com.cgsi.boylesportsnew
+com.virginbet.virginbetuk
+com.galacoral.android
+com.bwinlabs.betdroid
+com.betfair.sportsbook
+com.dabblesports.uk.betting
+com.talksportbet.bettingapp
+com.livescore.lsbetuk
+com.quinnbet.fsb
+com.smarkets.sbk
+com.matchbook.client
+gaming.eatongate.com.kwiffapp
+# Japan: apps that place bets
+jp.keitan.puma
+com.loverin.app
+jp.co.rsquare.pakara
+jp.winkeiba
 
 [lottery]
 com.jackpocket
 com.nttdocomo.android.toto
 jp.co.rakuten.toto.okupita
 jp.takarakujiofficial.android
+# US: official state lottery apps and ticket sellers
+com.texas.lottery
+gov.ca.lot.caLotteryApp
+air.com.eprize.nylottery.app.NYLotteryApp
+com.flalottery.FLALOTTERY
+com.lottery.georgia
+com.jackpot.lotteryservices
+com.mdi.azlottery
+com.walottery.mobileapp
+com.dreamit.lcm
+com.fjorge.southdakotalottery
+org.oregonlottery.mobile.android
+com.gtechg2.mobile.indiana
+com.va.lottery
+com.rhodeisland.lottery.fenix
+com.nhlottery.app.android
+com.montanalottery.app
+com.wilottery.mobile
+com.hostworks.lottery
+us.nj.state.lottery.mobile
+com.pollardbanknote.PlayOnKS
+com.sgi.palottery
+com.michiganlottery
+com.missouri.lottery
+# Japan: apps that sell toto
+jp.auone.autoto_a
+jp.co.jibunbank.jibuntoto
 
 [fantasy]
 com.draftkings.dknativermgGP
@@ -47,9 +178,58 @@ com.underdogsports.fantasy
 com.kalshi.mobile
 com.polymarket.android
 com.draftkings.predict
+# Real-money fantasy and prediction markets, rated "Adults only 18+"
+com.sleeperbot
+com.Betscoop
+com.boomfantasy.projectbeta
+com.draftkings.picksix
+com.fanball.fanball_native_prod
+com.flexbetsapp
+com.parlayplay.app
+com.splash.splashsports
+com.sports.playsqor
+com.wannaparlay.us
+app.instabet.betr
+com.dabblesports.us_fantasy
+us.novig.app
+com.prophetxsweepstake
+com.og.app.android
+com.rolr.app
+co.median.android.wzbenm
+com.smarkets
 
 [info]
 jp.co.netdreamers.netkeiba
+# US: betting odds and tips
+com.bettingpros.app.play
+com.oddsjam.app
+com.overdrivemarketing.oddstrader.production
+com.scoresandodds.mobile
+st.colorca.outlier
+# Japan: racing news, odds and tips
+jp.co.netdreamers.netkeirin
+jp.jravan.ar
+jp.umanity.keiba
+jp.umanity.nar
+jp.umarkle.app
+jp.go.keiba.nar
+jp.co.nikkankeiba
+jp.co.daily.uma36
+jp.co.kobe_np.uma36epaper
+com.spaia_keiba
+com.siva.ai.keiba.app.v2
+jp.mynavi.android.keibagp
+com.totor.soda
+com.jmdc.keirin
+com.keirin_net_navi.android
+jp.macour.sp.macourreader
+jp.play.boat365
+com.kyoutei.highclass
+com.intelli_betai
+com.totor.autoracenotifierandroid
+com.boatracemiyajima.officialapp
+jp.co.mikuniks.forecast
+jp.brtsu.tsunavi2
 
 [excluded]
 net.sp777town.gp.ps*

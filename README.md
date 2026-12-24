@@ -44,3 +44,5 @@ big-endian FNV-1a hashes of the domain names (test vectors in `hash_vectors.txt`
 ## Copy into the app
 
 `python3 build.py --install-assets <app repository>/app/src/main/assets` copies the result into the app.
+Run it with `--stamp` set to a time before the published `generated_at`: when the bundled version is newer than the published
+one, the app does not download until the next daily build.

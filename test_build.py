@@ -165,7 +165,7 @@ class Apps(unittest.TestCase):
         self.assertIn("com.kalshi.mobile", a["fantasy"])
         self.assertIn("jp.co.netdreamers.netkeiba", a["info"])
         self.assertEqual(a["excluded"], ["net.sp777town.gp.ps*"])
-        self.assertEqual(build.app_count(a), 37)
+        self.assertEqual(build.app_count(a), 209)
 
     def test_bad_files(self):
         for bad in ["a.b\n", "[gray]\na.b\n", "[core]\na b\n", "[core]\na.b\n[info]\na.b\n"]:
